@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitemap - P.S. Senior Secondary School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .sitemap-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .sitemap-container h1 {
+            text-align: center;
+            color: #6366f1;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        .sitemap-column {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .sitemap-section {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #6366f1;
+        }
+
+        .sitemap-section h3 {
+            color: #6366f1;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .sitemap-section ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sitemap-section li {
+            margin: 10px 0;
+        }
+
+        .sitemap-section a {
+            color: #4f46e5;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+
+        .sitemap-section a:hover {
+            color: #6366f1;
+            padding-left: 5px;
+        }
+
+        .sitemap-section a::before {
+            content: "→";
+            margin-right: 8px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .sitemap-section a:hover::before {
+            opacity: 1;
+        }
+
+        .description {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-top: 30px;
+            text-align: center;
+            padding: 20px;
+            background: #eef2ff;
+            border-radius: 8px;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .back-link a {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #6366f1;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .back-link a:hover {
+            background: #4f46e5;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">P.S. Senior Secondary School</span>
+                    </div>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="admission.html" class="nav-link">Admission</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="sitemap.html" class="nav-link active">Sitemap</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="sitemap-container">
+        <h1><i class="fas fa-sitemap"></i> Website Sitemap</h1>
+
+        <div class="description">
+            <p>Welcome to our website sitemap. Here you can find all the pages and sections of P.S. Senior Secondary
+                School website. Click on any link to navigate to that page.</p>
+        </div>
+
+        <div class="sitemap-column">
+            <!-- Main Pages -->
+            <div class="sitemap-section">
+                <h3><i class="fas fa-home"></i> Main Pages</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- About Section -->
+            <div class="sitemap-section">
+                <h3><i class="fas fa-info-circle"></i> About</h3>
+                <ul>
+                    <li><a href="school-campus.html">School & Campus</a></li>
+                    <li><a href="principal.html">Principal</a></li>
+                    <li><a href="correspondent.html">Correspondent</a></li>
+                    <li><a href="committees.html">School Committees</a></li>
+                </ul>
+            </div>
+
+            <!-- Academics & Information -->
+            <div class="sitemap-section">
+                <h3><i class="fas fa-book"></i> Academics</h3>
+                <ul>
+                    <li><a href="cbse-mandatory.html">CBSE Mandatory Disclosure</a></li>
+                    <li><a href="activities.html">Co-Curricular Activities</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+            </div>
+
+            <!-- Gallery & Media -->
+            <div class="sitemap-section">
+                <h3><i class="fas fa-images"></i> Gallery & Media</h3>
+                <ul>
+                    <li><a href="gallery.html">Photo Gallery</a></li>
+                    <li><a href="events.html">Event Coverage</a></li>
+                </ul>
+            </div>
+
+            <!-- Policies -->
+            <div class="sitemap-section">
+                <h3><i class="fas fa-shield-alt"></i> Policies</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Resources -->
+            <div class="sitemap-section">
+                <h3><i class="fas fa-download"></i> Resources</h3>
+                <ul>
+                    <li><a href="sitemap.xml">XML Sitemap</a></li>
+                    <li><a href="sitemap.html">HTML Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="description">
+            <h3>Need Help?</h3>
+            <p>If you can't find what you're looking for, please <a href="contact.html">contact us</a>. Our team is
+                here to help!</p>
+        </div>
+
+        <div class="back-link">
+            <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-name">P.S. Senior Secondary School</span>
+                        </div>
+                    </a>
+                    <p>A constituent unit of P.S. Educational Society, dedicated to the cause of education since 1905.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="admission.html">Admission</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="cbse-mandatory.html">CBSE Info</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="sitemap.html">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><strong>Address:</strong> Sriperumbudur, Oragadam, Kancheepuram, Tamil Nadu - 602105</p>
+                    <p><strong>Phone:</strong> +91 44 2717 2701</p>
+                    <p><strong>Email:</strong> pssenior2014@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 P.S. Senior Secondary School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
